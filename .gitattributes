@@ -1,0 +1,2 @@
+# MadGraph5 cards, counted as Shell in the language statistics
+*.mg5 linguist-language=Shell
