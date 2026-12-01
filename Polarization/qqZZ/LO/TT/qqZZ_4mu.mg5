@@ -1,9 +1,9 @@
 set automatic_html_opening False --no_save
 set notification_center False --no_save
 set zerowidth_tchannel False --no_save
-set nb_core 1 --no_save
-set nb_core_pythia8 1 --no_save
-set nb_core_delphes 1 --no_save
+set nb_core 40 --no_save
+set nb_core_pythia8 40 --no_save
+set nb_core_delphes 40 --no_save
 import model SM_Loop_VPolar
 define p = g u c d s b u~ c~ d~ s~ b~
 define j = g u c d s b u~ c~ d~ s~ b~
