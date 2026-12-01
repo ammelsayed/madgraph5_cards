@@ -1,0 +1,36 @@
+set automatic_html_opening False --no_save
+set notification_center False --no_save
+set zerowidth_tchannel False --no_save
+set nb_core 40 --no_save
+set nb_core_pythia8 40 --no_save
+set nb_core_delphes 40 --no_save
+import model sm
+define p = g u c d s b u~ c~ d~ s~ b~
+define j = g u c d s b u~ c~ d~ s~ b~
+define l+ = e+ mu+ ta+
+define l- = e- mu- ta-
+define vl = ve vm vt
+define vl~ = ve~ vm~ vt~
+generate p p > w+ w- z / h, (w+ > l+ vl), (w- > l- vl~), (z > l+ l-)
+add process p p > w+ z z / h, (w+ > j j), (z > l+ l-), (z > l+ l-)
+add process p p > w- z z / h, (w- > j j), (z > l+ l-), (z > l+ l-)
+add process p p > z z z / h, (z > j j), (z > l+ l-), (z > l+ l-)
+add process p p > z z z / h, (z > vl vl~), (z > l+ l-), (z > l+ l-)
+output Triboson/VVV/NoHiggs/VVV_4L -f
+launch Triboson/VVV/NoHiggs/VVV_4L
+shower = Pythia8
+detector = Delphes
+analysis = OFF
+madspin = OFF
+reweight = OFF
+done
+set lhc 13.6
+./Cards/Pythia8/pythia8_card_TuneA14.dat
+./Cards/Delphes/delphes_card_ATLAS_FatJetPTMin50.tcl
+set pdlabel lhapdf
+set lhaid 331900 # NNPDF40_lo_as_01180
+set use_syst True
+set systematics_program systematics
+set systematics_arguments ['--together=mur,muf,dyn', '--pdf=errorset']
+set nevents 10_000
+done
