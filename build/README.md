@@ -1,0 +1,3 @@
+- In here the html, css and js files will be added that will help th user in finding the processes of interest, or identify the backgrounds for some specific process based on the final state objects multiplcities such as for the lepton multiplicites, jet multiplicities, b-quark multiplicities, neutino multicplicites (estimate of $E_T^{miss}$)
+- A system that can help the user easily set the number of cores to be used, the beam energy, the PDF set to be used, use or not use the existing Delphes/Pythia8 cards, and which cards to use, add or not add some final state object cuts .. etc.
+- A user can also identify the SM backgrounds for some processes then download the corresponding scripts for later pheno studies.
