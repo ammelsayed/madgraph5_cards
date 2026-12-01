@@ -14,12 +14,15 @@ define vl~ = ve~ vm~
 generate p p > e- e+ e- e+ QCD<=0 QED<=4 / a z zt za
 output Polarization/SM_Loop_VPolar/qqZZ/LO/LL/SpecialCuts1/qqZZ_4e -f
 launch Polarization/SM_Loop_VPolar/qqZZ/LO/LL/SpecialCuts1/qqZZ_4e
-shower = OFF
-detector = OFF
+shower = Pythia8
+detector = Delphes
 analysis = OFF
 madspin = OFF
+reweight = OFF
 done
 set lhc 13.6
+./Cards/Pythia8/pythia8_card_TuneA14.dat
+./Cards/Delphes/delphes_card_ATLAS_FatJetPTMin50.tcl
 set pdlabel lhapdf
 set lhaid 331700 # NNPDF40_nlo_as_01180
 set dynamical_scale_choice 3

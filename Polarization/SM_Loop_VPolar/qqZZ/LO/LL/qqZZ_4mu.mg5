@@ -14,12 +14,15 @@ define vl~ = ve~ vm~
 generate p p > mu- mu+ mu- mu+ QCD<=0 QED<=4 / a z zt za
 output Polarization/SM_Loop_VPolar/qqZZ/LO/LL/qqZZ_4mu -f
 launch Polarization/SM_Loop_VPolar/qqZZ/LO/LL/qqZZ_4mu
-shower = OFF
-detector = OFF
+shower = Pythia8
+detector = Delphes
 analysis = OFF
 madspin = OFF
+reweight = OFF
 done
 set lhc 13.6
+./Cards/Pythia8/pythia8_card_TuneA14.dat
+./Cards/Delphes/delphes_card_ATLAS_FatJetPTMin50.tcl
 set pdlabel lhapdf
 set lhaid 331700 # NNPDF40_nlo_as_01180
 set me_frame [3,4,5,6] # helicity frame = 4l (ZZ) rest frame
