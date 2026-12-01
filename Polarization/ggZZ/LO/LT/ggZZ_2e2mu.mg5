@@ -1,0 +1,33 @@
+set automatic_html_opening False --no_save
+set notification_center False --no_save
+set zerowidth_tchannel False --no_save
+set nb_core 1 --no_save
+set nb_core_pythia8 1 --no_save
+set nb_core_delphes 1 --no_save
+import model SM_Loop_VPolar
+define p = g u c d s b u~ c~ d~ s~ b~
+define j = g u c d s b u~ c~ d~ s~ b~
+define l+ = e+ mu+
+define l- = e- mu-
+define vl = ve vm
+define vl~ = ve~ vm~
+generate g g > e- e+ mu- mu+ QCD<=2 QED<=4 [noborn=QCD] / a z z0>=1 zt>=1 za
+output Polarization/ggZZ/LO/LT/ggZZ_2e2mu -f
+launch Polarization/ggZZ/LO/LT/ggZZ_2e2mu
+shower = OFF
+detector = OFF
+analysis = OFF
+madspin = OFF
+done
+set lhc 13.6
+set pdlabel lhapdf
+set lhaid 331700 # NNPDF40_nlo_as_01180
+set me_frame [3,4,5,6] # helicity frame = 4l (ZZ) rest frame
+set etal 2.7
+set drll 0.1
+set mmll 5.0 # GeV
+set use_syst True
+set systematics_program systematics
+set systematics_arguments ['--together=mur,muf,dyn', '--pdf=errorset']
+set nevents 10000
+done
