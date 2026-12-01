@@ -11,4 +11,6 @@ charged leptons and by the decay channels of the three Z bosons.
 
 - The photon contributions are neglected and both the on-shell and the off-shell contributions of the Z bosons are included.
 
+- Gluon induced `z z z` production is loop induced, and its cross section is about $10^{-5}$ of the quark induced one (estimated by us). This production mode can therefore be neglected. The same trend holds for the triboson channels with photons, where [arXiv:2309.15068](https://arxiv.org/abs/2309.15068) finds the ratio $\sigma_{gg}/\sigma_{q\bar{q}}$ to be of order $10^{-3}$ for $Z\gamma\gamma$ and of order $10^{-4}$ for $ZZ\gamma$, both small enough to be neglected.
+
 - The `NoHiggs/` folder holds a copy of these cards in which the generation command carries the `/ h` veto, so diagrams with an intermediate Higgs boson are rejected. Those cards should be used when the Higgs boson effects are to be considered separately, for instance in a Higgs search where the Higgs boson enters only through the signal channels such as `gg > h` or vector boson fusion production and the triboson sample stands for the irreducible background.
