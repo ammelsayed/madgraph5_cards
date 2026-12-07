@@ -11,7 +11,7 @@ define l+ = e+ mu+ ta+
 define l- = e- mu- ta-
 define vl = ve vm vt
 define vl~ = ve~ vm~ vt~
-generate p p > z z / h QCD==0 QED==2, z > l+ l-, z > l+ l-
+generate p p > z z / h QCD==0 QED==2, z > l+ l-
 output Diboson/qqZZ/LO/NoHiggs/qqZZ_4L -f
 launch Diboson/qqZZ/LO/NoHiggs/qqZZ_4L
 shower = Pythia8
