@@ -24,8 +24,9 @@ set lhc 13.6
 ./Cards/Pythia8/pythia8_card_TuneA14.dat
 ./Cards/Delphes/delphes_card_ATLAS_FatJetPTMin50.tcl
 set pdlabel lhapdf
-set lhaid 331900
-set use_syst False
-set iseed 0
+set lhaid 331900 # NNPDF40_lo_as_01180
+set use_syst True
+set systematics_program systematics
+set systematics_arguments ['--together=mur,muf,dyn', '--pdf=errorset']
 set nevents 10_000
 done

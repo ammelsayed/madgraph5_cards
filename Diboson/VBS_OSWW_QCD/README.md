@@ -4,5 +4,5 @@ Inclusive and decay cards for the opposite sign charged current vector boson sca
 
 - Coupling order constraint `QED==2 QCD>0`
 - Inclusive card holds 2080 diagrams over 107 subprocesses before any W decay
-- No Higgs line, so no `NoHiggs` mirror
+- The Higgs propagator is absent at this coupling order, so the `NoHiggs` mirror carries the same four cards and reproduces the `LO` set exactly
 - The two W bosons carry opposite charge and are therefore distinct, so a decay card assigns one channel to each and never repeats the same decay specification
