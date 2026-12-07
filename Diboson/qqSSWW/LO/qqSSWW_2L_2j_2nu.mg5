@@ -11,8 +11,8 @@ define l+ = e+ mu+ ta+
 define l- = e- mu- ta-
 define vl = ve vm vt
 define vl~ = ve~ vm~ vt~
-generate p p > w+ w+ j j QED<=99 QCD<=99, w+ > l+ vl, w+ > l+ vl
-add process p p > w- w- j j QED<=99 QCD<=99, w- > l- vl~, w- > l- vl~
+generate p p > w+ w+ j j QED<=99 QCD<=99, w+ > l+ vl
+add process p p > w- w- j j QED<=99 QCD<=99, w- > l- vl~
 output Diboson/qqSSWW/LO/qqSSWW_2L_2j_2nu -f
 launch Diboson/qqSSWW/LO/qqSSWW_2L_2j_2nu
 shower = Pythia8
