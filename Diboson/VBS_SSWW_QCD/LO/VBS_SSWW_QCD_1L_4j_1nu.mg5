@@ -13,8 +13,8 @@ define vl = ve vm vt
 define vl~ = ve~ vm~ vt~
 generate p p > w+ w+ j j QED==2 QCD>0, w+ > l+ vl, w+ > j j
 add process p p > w- w- j j QED==2 QCD>0, w- > l- vl~, w- > j j
-output Diboson/qqSSWW_QCD/LO/qqSSWW_QCD_1L_4j_1nu -f
-launch Diboson/qqSSWW_QCD/LO/qqSSWW_QCD_1L_4j_1nu
+output Diboson/VBS_SSWW_QCD/LO/qqSSWW_QCD_1L_4j_1nu -f
+launch Diboson/VBS_SSWW_QCD/LO/qqSSWW_QCD_1L_4j_1nu
 shower = Pythia8
 detector = Delphes
 analysis = OFF
