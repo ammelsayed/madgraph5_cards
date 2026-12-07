@@ -11,10 +11,10 @@ define l+ = e+ mu+ ta+
 define l- = e- mu- ta-
 define vl = ve vm vt
 define vl~ = ve~ vm~ vt~
-generate p p > w+ w+ j j QED>2 QCD==0, w+ > l+ vl, w+ > l+ vl
-add process p p > w- w- j j QED>2 QCD==0, w- > l- vl~, w- > l- vl~
-output Diboson/qqSSWW_QED/LO/qqSSWW_QED_2L_2j_2nu -f
-launch Diboson/qqSSWW_QED/LO/qqSSWW_QED_2L_2j_2nu
+generate p p > w+ w+ j j QED>2 QCD==0, w+ > l+ vl, w+ > j j
+add process p p > w- w- j j QED>2 QCD==0, w- > l- vl~, w- > j j
+output Diboson/VBS_SSWW_EW/LO/qqSSWW_QED_1L_4j_1nu -f
+launch Diboson/VBS_SSWW_EW/LO/qqSSWW_QED_1L_4j_1nu
 shower = Pythia8
 detector = Delphes
 analysis = OFF
